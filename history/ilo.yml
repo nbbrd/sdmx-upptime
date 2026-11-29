@@ -1,7 +1,7 @@
 url: https://sdmx.ilo.org/rest/dataflow/all/all/latest
-status: up
-code: 200
-responseTime: 2566
-lastUpdated: 2026-11-29T03:21:45.838Z
+status: down
+code: 500
+responseTime: 1359
+lastUpdated: 2026-11-29T13:01:04.149Z
 startTime: 2021-09-20T12:41:43.000Z
 generator: Upptime <https://github.com/upptime/upptime>
