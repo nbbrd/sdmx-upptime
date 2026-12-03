@@ -1,7 +1,7 @@
 url: https://api.worldbank.org/v2/sdmx/rest/dataflow/all/all/latest/
 status: up
 code: 200
-responseTime: 778
-lastUpdated: 2026-12-02T18:06:22.974Z
+responseTime: 547
+lastUpdated: 2026-12-03T21:56:41.304Z
 startTime: 2021-09-20T12:43:38.000Z
 generator: Upptime <https://github.com/upptime/upptime>
