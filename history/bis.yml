@@ -1,7 +1,7 @@
 url: https://stats.bis.org/api/v1/dataflow/all/all/latest
 status: up
 code: 200
-responseTime: 1259
-lastUpdated: 2026-12-04T11:19:36.328Z
+responseTime: 531
+lastUpdated: 2026-12-05T03:55:06.306Z
 startTime: 2021-09-20T12:41:20.000Z
 generator: Upptime <https://github.com/upptime/upptime>
