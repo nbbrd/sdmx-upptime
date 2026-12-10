@@ -1,7 +1,7 @@
 url: https://api.statcan.gc.ca/census-recensement/profile/sdmx/rest/dataflow/all/all/latest
 status: up
 code: 200
-responseTime: 464
-lastUpdated: 2026-12-09T07:17:05.337Z
+responseTime: 236
+lastUpdated: 2026-12-10T11:06:53.829Z
 startTime: 2026-01-20T11:29:58.357Z
 generator: Upptime <https://github.com/upptime/upptime>
