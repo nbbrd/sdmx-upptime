@@ -1,7 +1,7 @@
 url: https://www150.statcan.gc.ca/t1/wds/rest/getAllCubesListLite
 status: up
 code: 200
-responseTime: 330
-lastUpdated: 2026-12-11T11:57:27.727Z
+responseTime: 184
+lastUpdated: 2026-12-12T12:02:23.146Z
 startTime: 2021-11-12T14:33:38.000Z
 generator: Upptime <https://github.com/upptime/upptime>
