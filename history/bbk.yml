@@ -1,7 +1,7 @@
 url: https://api.statistiken.bundesbank.de/rest/metadata/dataflow/BBK
 status: up
 code: 200
-responseTime: 776
-lastUpdated: 2026-12-11T11:49:30.963Z
+responseTime: 742
+lastUpdated: 2026-12-12T11:59:59.110Z
 startTime: 2021-09-20T12:41:19.000Z
 generator: Upptime <https://github.com/upptime/upptime>
