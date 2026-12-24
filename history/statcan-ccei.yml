@@ -1,7 +1,7 @@
 url: https://api.statcan.gc.ca/ccei-ccie/sdmx/rest/dataflow/all/all/latest
 status: up
 code: 200
-responseTime: 2739
-lastUpdated: 2026-12-23T03:01:23.125Z
+responseTime: 2973
+lastUpdated: 2026-12-24T03:08:15.963Z
 startTime: 2026-01-20T11:29:56.666Z
 generator: Upptime <https://github.com/upptime/upptime>
