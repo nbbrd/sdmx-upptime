@@ -1,7 +1,7 @@
 url: https://stat.nbb.be/restsdmx/sdmx.ashx/GetDataStructure/ALL
-status: up
-code: 200
-responseTime: 1479
-lastUpdated: 2026-12-25T02:58:09.471Z
+status: down
+code: 403
+responseTime: 472
+lastUpdated: 2026-12-25T23:24:56.053Z
 startTime: 2021-09-20T12:43:23.000Z
 generator: Upptime <https://github.com/upptime/upptime>
