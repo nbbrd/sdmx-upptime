@@ -1,7 +1,7 @@
 url: https://esploradati.istat.it/SDMXWS/rest/dataflow/all/all/latest
-status: up
-code: 200
-responseTime: 55455
-lastUpdated: 2026-12-26T19:52:25.759Z
+status: down
+code: 500
+responseTime: 35886
+lastUpdated: 2026-12-26T23:17:01.284Z
 startTime: 2021-09-20T12:43:20.000Z
 generator: Upptime <https://github.com/upptime/upptime>
